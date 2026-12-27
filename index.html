@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>无声小剧场 · YLUNA</title>
+<link rel="stylesheet" href="./screen.css">
+<header><b>YLUNA　/　CINEMA</b><a href="https://yluna-36.github.io/inner/lab/#theater">网站片单 ↗</a></header>
+<main>
+ <nav id="reel" aria-label="选择短片"></nav>
+ <section class="desk" aria-label="放映台">
+  <div id="screen"></div>
+  <aside>
+   <span id="meta"></span>
+   <h1></h1>
+   <output id="clock" aria-live="off" title="分钟、秒、帧"></output>
+   <div id="edits" aria-label="按章播放"></div>
+   <div id="jog"><button id="back">← 上一帧</button><button id="next">下一帧 →</button></div>
+   <a id="stage" target="_blank" rel="noopener"></a>
+   <small id="notice" role="status"></small>
+  </aside>
+ </section>
+ <footer>点封面选片，点章节从这一幕开始播放。时间码按分、秒、帧显示。原片从个人网站按需加载。</footer>
+</main>
+<script type="module" src="./screen.mjs"></script>
+</html>
